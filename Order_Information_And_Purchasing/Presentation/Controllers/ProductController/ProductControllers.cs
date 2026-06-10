@@ -9,7 +9,6 @@ namespace Order_Information_And_Purchasing.Presentation.Controllers.ProductContr
     [Authorize]
     [ApiController]
     [Route("api/products")]
-    [AllowAnonymous]
     public class ProductControllers : ControllerBase
     {
         protected readonly IService _service;

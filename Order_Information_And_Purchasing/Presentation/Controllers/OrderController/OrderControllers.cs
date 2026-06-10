@@ -14,7 +14,6 @@ namespace Order_Information_And_Purchasing.Presentation.Controllers.OrderControl
     [Authorize]
     [ApiController]
     [Route("api/order")]
-    [AllowAnonymous]
     public class OrderControllers:ControllerBase
     {
         private readonly IService _service;

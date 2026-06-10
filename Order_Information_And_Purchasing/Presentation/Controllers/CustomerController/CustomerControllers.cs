@@ -14,7 +14,6 @@ namespace Order_Information_And_Purchasing.Presentation.Controllers.CustomerCont
     [Authorize]
     [ApiController]
     [Route("api/customers")]
-    [AllowAnonymous]
     public class CustomerControllers : ControllerBase
     {
         private readonly IService _service;
